@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI@Princeton</title>
+  <meta name="description" content="AI@Princeton is a student organization at Princeton University.">
+  <link rel="icon" href="images/aiatp-logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== TOP BAR (copy this exact block into every page; move aria-current to the active link) ===== -->
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <img src="images/aiatp-logo.png" alt="AI@Princeton logo">
+        <span>AI@Princeton</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html" aria-current="page">About</a>
+        <a href="aitt.html">AITT</a>
+        <a href="past-presidents.html">Past Presidents</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <h1>AI@Princeton</h1>
+          <!-- PLACEHOLDER: replace with the club's one-sentence description -->
+          <p class="lede">Placeholder: a one-sentence description of AI@Princeton goes here, saying who the club is for and what it does.</p>
+          <div class="btns">
+            <a class="btn" href="#about">About us</a>
+            <a class="btn alt" href="#officers">Meet the officers</a>
+          </div>
+        </div>
+        <div class="hero-photo sticker">
+          <img src="images/hero.jpg" alt="Members at the AI@Princeton Boba Social, Fall 2026">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="band" id="about">
+      <div class="wrap">
+        <h2>About us</h2>
+        <!-- PLACEHOLDER: replace with the general description of the club -->
+        <p>Placeholder: two or three sentences about AI@Princeton: when and why it started, who its members are, and what a semester with the club looks like.</p>
+
+        <!-- PLACEHOLDER: three things the club does. Rename or delete cards as needed. -->
+        <div class="cards">
+          <div class="card sticker">
+            <span class="chip"></span>
+            <h3>Placeholder: Events</h3>
+            <p>Short description of talks, socials or workshops.</p>
+          </div>
+          <div class="card sticker">
+            <span class="chip"></span>
+            <h3>Placeholder: AITT</h3>
+            <p>One line about AITT, linking to its page.</p>
+          </div>
+          <div class="card sticker">
+            <span class="chip"></span>
+            <h3>Placeholder: Community</h3>
+            <p>Short description of how members connect.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SPONSORS (rolling window) ===== -->
+    <section class="band gold" id="sponsors">
+      <div class="wrap">
+        <h2>Our sponsors this year</h2>
+        <p>Thank you to the organizations supporting AI@Princeton.</p>
+        <div class="marquee" aria-label="Sponsors">
+          <!--
+            Add one <div class="sponsor"> per sponsor, with their logo:
+              <div class="sponsor"><img src="images/sponsors/name.png" alt="Sponsor Name"></div>
+            List each sponsor ONCE; js/main.js repeats the list so it scrolls seamlessly.
+          -->
+          <div class="track" id="sponsor-track">
+            <div class="sponsor">Sponsor 1</div>
+            <div class="sponsor">Sponsor 2</div>
+            <div class="sponsor">Sponsor 3</div>
+            <div class="sponsor">Sponsor 4</div>
+            <div class="sponsor">Sponsor 5</div>
+            <div class="sponsor">Sponsor 6</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== OFFICERS ===== -->
+    <section class="band" id="officers">
+      <div class="wrap">
+        <h2>Officers</h2>
+        <p class="small">Placeholder names and roles below.</p>
+        <!--
+          One block per officer. With a photo:
+            <div class="officer sticker">
+              <img src="images/officers/firstname-lastname.jpg" alt="Firstname Lastname">
+              <h3>Firstname Lastname</h3>
+              <p>Role</p>
+            </div>
+          Without a photo yet, use <div class="initials">FL</div> instead of the <img>.
+          Square photos work best.
+        -->
+        <div class="officers">
+          <div class="officer sticker"><div class="initials">P</div><h3>Officer Name</h3><p>President</p></div>
+          <div class="officer sticker"><div class="initials">VP</div><h3>Officer Name</h3><p>Vice President</p></div>
+          <div class="officer sticker"><div class="initials">T</div><h3>Officer Name</h3><p>Treasurer</p></div>
+          <div class="officer sticker"><div class="initials">S</div><h3>Officer Name</h3><p>Secretary</p></div>
+          <div class="officer sticker"><div class="initials">CX</div><h3>Christine Xu</h3><p>Website</p></div>
+          <div class="officer sticker"><div class="initials">E</div><h3>Officer Name</h3><p>Events</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER (copy into every page) ===== -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-logos">
+        <img src="images/aiatp-logo.png" alt="AI@Princeton logo">
+        <!-- Replace this slot with the official Princeton University logo file:
+             <img src="images/princeton-logo.png" alt="Princeton University"> -->
+        <div class="logo-slot">Princeton University logo</div>
+      </div>
+      <div>
+        <p class="small" style="margin:0">© 2026 AI@Princeton · A student organization at Princeton University</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
