@@ -1,4 +1,4 @@
-// loops the sponsor row by copying it once
+// loop sponsor row
 {
   const track = document.getElementById("sponsor-track");
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;

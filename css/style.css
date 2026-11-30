@@ -1,5 +1,3 @@
-/* AI@Princeton styles: orange, blue, thick black outlines */
-
 /* colors */
 :root {
   --gold: #ffbc01;
@@ -98,7 +96,7 @@ p { margin: 0 0 1em; max-width: 68ch; }
 .card:nth-child(2) .chip { background: var(--gold); }
 .card p { margin: 0; color: #333; }
 
-/* sponsor marquee */
+/* sponsors */
 .marquee {
   overflow: hidden; margin-top: 26px; padding: 18px 0;
   border: var(--line); border-radius: var(--radius); background: #fff; box-shadow: var(--shadow);
@@ -159,7 +157,7 @@ p { margin: 0 0 1em; max-width: 68ch; }
 .footer a { color: var(--ink); }
 .small { font-size: 13.5px; color: var(--muted); }
 
-/* narrow screens */
+/* mobile */
 @media (max-width: 800px) {
   .hero .wrap { grid-template-columns: minmax(0, 1fr); }
   .hero-photo { transform: none; }
@@ -172,7 +170,7 @@ p { margin: 0 0 1em; max-width: 68ch; }
   .timeline .years { justify-self: start; }
 }
 
-/* how to join + faculty */
+/* join + faculty */
 .split { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; margin-top: 44px; }
 .split p { margin: 0; }
 .card a, .split a, .contact a, .band p a { font-weight: 600; text-decoration-thickness: 2px; text-underline-offset: 3px; }
@@ -200,11 +198,11 @@ p { margin: 0 0 1em; max-width: 68ch; }
 .officer .email { font-size: 13px; margin-top: 4px; overflow-wrap: anywhere; }
 .officer .email a { color: var(--ink); }
 
-/* past speakers list */
+/* speakers */
 .speakers { margin: 0; padding-left: 1.1em; }
 .speakers li { margin-bottom: 6px; }
 
-/* director contact button */
+/* contact button */
 .contact-btn {
   display: inline-flex; align-items: center; justify-content: center; min-height: 36px;
   margin-top: 10px; padding: 4px 16px; font-size: 14px; font-weight: 700; text-decoration: none;
